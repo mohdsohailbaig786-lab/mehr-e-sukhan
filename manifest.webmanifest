@@ -1,0 +1,19 @@
+{
+  "name": "Mehr-e-Sukhan",
+  "short_name": "Mehr-e-Sukhan",
+  "description": "Mustanad kalaam aur aap ki apni shayari",
+  "lang": "ur-Latn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c1719",
+  "theme_color": "#0c1719",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
